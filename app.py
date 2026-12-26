@@ -27,7 +27,7 @@ from PIL import Image, ImageOps  # noqa: E402
 
 import awiidev_kit as kit  # noqa: E402
 
-SOURCE_URL = "https://github.com/AwiiDev/awiidev-agrandir"
+SOURCE_URL = "https://github.com/AwiiDev/Agrandir"
 MODELS = HERE / "models"
 LEVELS = {"Léger (garde le grain)": "leger", "Moyen": "moyen", "Fort (photo très bruitée)": "fort"}
 FACTORS = {"×2": 2, "×4": 4}
